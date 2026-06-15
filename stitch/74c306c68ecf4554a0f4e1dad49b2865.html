@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings and Preferences - RecoverLoop Console</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#505f76",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "primary": "#3525cd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "on-secondary-container": "#54647a",
+                        "secondary-container": "#d0e1fb",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-container": "#eceef0",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-background": "#191c1e",
+                        "on-tertiary-container": "#ffd2be",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-low": "#f2f4f6",
+                        "on-secondary-fixed": "#0b1c30",
+                        "tertiary": "#7e3000",
+                        "error-container": "#ffdad6",
+                        "background": "#f7f9fb",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#4d44e3",
+                        "surface": "#f7f9fb",
+                        "tertiary-fixed": "#ffdbcc",
+                        "outline": "#777587",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "primary-container": "#4f46e5",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#e2dfff",
+                        "on-surface": "#191c1e",
+                        "on-surface-variant": "#464555",
+                        "tertiary-container": "#a44100",
+                        "on-primary-fixed": "#0f0069",
+                        "outline-variant": "#c7c4d8",
+                        "surface-container-high": "#e6e8ea",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-primary-container": "#dad7ff",
+                        "on-tertiary-fixed": "#351000",
+                        "surface-bright": "#f7f9fb",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "sm": "8px",
+                        "container-margin": "24px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "code": ["JetBrains Mono"],
+                        "headline-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "code": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+        }
+        .material-symbols-outlined.fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-hidden flex h-screen">
+<!-- SideNavBar -->
+<nav class="bg-surface-container-lowest w-[240px] h-screen border-r border-outline-variant flex flex-col py-lg px-md shrink-0">
+<!-- Header -->
+<div class="mb-lg px-sm">
+<h1 class="font-headline-sm text-headline-sm font-semibold text-primary">RecoverLoop</h1>
+<p class="font-body-sm text-body-sm text-secondary">Console v1.0</p>
+</div>
+<!-- Main Tabs -->
+<div class="flex-1 flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-sm py-sm rounded-DEFAULT text-secondary hover:bg-surface-container-high transition-colors cursor-pointer active:opacity-80" href="#">
+<span class="material-symbols-outlined text-[20px]">feedback</span>
+<span class="font-body-md text-body-md">Feedback Operations</span>
+</a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-DEFAULT text-secondary hover:bg-surface-container-high transition-colors cursor-pointer active:opacity-80" href="#">
+<span class="material-symbols-outlined text-[20px]">dns</span>
+<span class="font-body-md text-body-md">Pipeline Board</span>
+</a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-DEFAULT bg-secondary-container text-on-secondary-container cursor-pointer active:opacity-80" href="#">
+<span class="material-symbols-outlined text-[20px] fill-icon">settings</span>
+<span class="font-body-md text-body-md font-medium">Settings</span>
+</a>
+</div>
+<!-- Footer Tabs -->
+<div class="mt-auto border-t border-outline-variant pt-sm flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-sm py-sm rounded-DEFAULT text-secondary hover:bg-surface-container-high transition-colors cursor-pointer active:opacity-80" href="#">
+<span class="material-symbols-outlined text-[20px]">help_outline</span>
+<span class="font-body-md text-body-md">Help</span>
+</a>
+<a class="flex items-center gap-sm px-sm py-sm rounded-DEFAULT text-secondary hover:bg-surface-container-high transition-colors cursor-pointer active:opacity-80" href="#">
+<span class="material-symbols-outlined text-[20px]">description</span>
+<span class="font-body-md text-body-md">Documentation</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 flex flex-col min-w-0 overflow-hidden relative">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest h-16 w-full border-b border-outline-variant flex justify-between items-center px-lg sticky top-0 z-50 shrink-0">
+<!-- Left: Brand/Nav -->
+<div class="flex items-center gap-xl h-full">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">RecoverLoop Console</span>
+<div class="h-full flex items-center gap-lg hidden md:flex">
+<a class="h-full flex items-center text-on-surface-variant hover:text-primary transition-all duration-200 font-body-sm text-body-sm" href="#">Live</a>
+<a class="h-full flex items-center text-on-surface-variant hover:text-primary transition-all duration-200 font-body-sm text-body-sm" href="#">Recovering</a>
+</div>
+</div>
+<!-- Right: Actions -->
+<div class="flex items-center gap-md">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-DEFAULT hover:opacity-90 transition-opacity">
+                    Create Feedback
+                </button>
+<div class="flex items-center gap-sm border-l border-outline-variant pl-md">
+<button class="text-secondary hover:bg-surface-container-high p-sm rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="text-secondary hover:bg-surface-container-high p-sm rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Scrollable Canvas -->
+<main class="flex-1 overflow-y-auto w-full bg-background flex flex-col">
+<div class="p-lg max-w-6xl mx-auto w-full flex-1 flex flex-col gap-lg pb-xl pt-xl">
+<!-- Page Header & Success Notification -->
+<div class="flex flex-col gap-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Settings and Preferences</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Workflow configuration page.</p>
+</div>
+<!-- Preferences Saved Banner (Simulated Active State) -->
+<div class="bg-primary-container text-on-primary-container p-md rounded-lg flex items-center justify-between border border-primary/20 shadow-sm">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined fill-icon text-on-primary-container">check_circle</span>
+<span class="font-body-md text-body-md font-medium">Preferences Saved successfully. Bridge connection verified.</span>
+</div>
+<button class="text-on-primary-container hover:bg-white/20 p-xs rounded-DEFAULT transition-colors">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<!-- Settings Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+<!-- Left Column (Wider for complex data) -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<!-- API Bridge Credentials Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low flex justify-between items-center">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">API Bridge Credentials</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Manage connection keys for automated data ingestion.</p>
+</div>
+<span class="material-symbols-outlined text-secondary">api</span>
+</div>
+<div class="p-lg flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant">Production Endpoint URL</label>
+<div class="flex items-center gap-sm">
+<input class="flex-1 bg-surface-container border border-outline-variant rounded-DEFAULT px-md py-sm font-code text-code text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" readonly="" type="text" value="https://api.recoverloop.io/v1/bridge/ingest"/>
+<button class="shrink-0 bg-surface text-secondary border border-outline-variant hover:bg-surface-container-high px-md py-sm rounded-DEFAULT transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant">Authentication Bearer Token</label>
+<div class="flex items-center gap-sm">
+<input class="flex-1 bg-surface-container border border-outline-variant rounded-DEFAULT px-md py-sm font-code text-code text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" readonly="" type="password" value="sk_live_1234567890abcdefghijklmnopqrstuvwxyz"/>
+<button class="shrink-0 bg-surface text-secondary border border-outline-variant hover:bg-surface-container-high px-md py-sm rounded-DEFAULT transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+<button class="shrink-0 bg-surface text-error border border-error/20 hover:bg-error-container px-md py-sm rounded-DEFAULT transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span class="font-label-md text-label-md">Rotate</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-xs">Rotating your token will immediately invalidate the current connection.</p>
+</div>
+</div>
+</section>
+<!-- Saved Filters Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low flex justify-between items-center">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Saved Filters</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Quick access to common data cuts across operations.</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-sm rounded-DEFAULT transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span class="font-label-md text-label-md">New Filter</span>
+</button>
+</div>
+<div class="flex flex-col">
+<!-- Table Header (Dense) -->
+<div class="grid grid-cols-12 gap-sm px-lg py-sm bg-surface-container-highest border-b border-outline-variant">
+<div class="col-span-4 font-label-md text-label-md text-on-surface-variant">Filter Name</div>
+<div class="col-span-6 font-label-md text-label-md text-on-surface-variant">Query Definition</div>
+<div class="col-span-2 font-label-md text-label-md text-on-surface-variant text-right">Actions</div>
+</div>
+<!-- Rows -->
+<div class="grid grid-cols-12 gap-sm px-lg py-sm border-b border-outline-variant items-center hover:bg-surface-container transition-colors group">
+<div class="col-span-4 font-body-sm text-body-sm text-on-surface font-medium">Critical Errors L24h</div>
+<div class="col-span-6 font-code text-code text-secondary truncate">status="error" severity&gt;7 time&gt;now-24h</div>
+<div class="col-span-2 flex justify-end gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-secondary hover:text-primary"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+<button class="text-secondary hover:text-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-sm px-lg py-sm border-b border-outline-variant items-center hover:bg-surface-container transition-colors group">
+<div class="col-span-4 font-body-sm text-body-sm text-on-surface font-medium">Stalled Recovery Loops</div>
+<div class="col-span-6 font-code text-code text-secondary truncate">type="loop" state="stalled" retries&gt;3</div>
+<div class="col-span-2 flex justify-end gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-secondary hover:text-primary"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+<button class="text-secondary hover:text-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-sm px-lg py-sm items-center hover:bg-surface-container transition-colors group">
+<div class="col-span-4 font-body-sm text-body-sm text-on-surface font-medium">APAC Region Outages</div>
+<div class="col-span-6 font-code text-code text-secondary truncate">region="apac" event_type="outage" active=true</div>
+<div class="col-span-2 flex justify-end gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-secondary hover:text-primary"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+<button class="text-secondary hover:text-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column (Narrower for toggles/prefs) -->
+<div class="lg:col-span-4 flex flex-col gap-lg">
+<!-- Global Preferences Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="px-lg py-md border-b border-outline-variant bg-surface-container-low">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Display &amp; Workspace</h3>
+</div>
+<div class="p-lg flex flex-col gap-xl">
+<!-- Default Dashboard View -->
+<div class="flex flex-col gap-sm">
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold">Default Dashboard View</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Select which perspective loads on login.</p>
+</div>
+<div class="flex flex-col gap-xs mt-sm border border-outline-variant rounded-lg overflow-hidden bg-surface-container-low p-xs">
+<label class="flex items-center gap-md p-sm hover:bg-surface-container-lowest rounded-DEFAULT cursor-pointer transition-colors">
+<input checked="" class="text-primary focus:ring-primary h-4 w-4 border-outline-variant bg-surface-container-lowest" name="dashboard_view" type="radio" value="operational"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Operational Topology</span>
+<span class="font-body-sm text-body-sm text-secondary text-[11px]">System-wide node map</span>
+</div>
+</label>
+<label class="flex items-center gap-md p-sm hover:bg-surface-container-lowest rounded-DEFAULT cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary h-4 w-4 border-outline-variant bg-surface-container-lowest" name="dashboard_view" type="radio" value="pipeline"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Active Pipeline Board</span>
+<span class="font-body-sm text-body-sm text-secondary text-[11px]">Kanban style issue tracking</span>
+</div>
+</label>
+<label class="flex items-center gap-md p-sm hover:bg-surface-container-lowest rounded-DEFAULT cursor-pointer transition-colors">
+<input class="text-primary focus:ring-primary h-4 w-4 border-outline-variant bg-surface-container-lowest" name="dashboard_view" type="radio" value="metrics"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Executive Metrics</span>
+<span class="font-body-sm text-body-sm text-secondary text-[11px]">High-level charts and SLOs</span>
+</div>
+</label>
+</div>
+</div>
+<div class="border-t border-outline-variant"></div>
+<!-- Notification Preferences (Density) -->
+<div class="flex flex-col gap-sm">
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold">Data Density Level</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Affects tables, lists, and log outputs.</p>
+</div>
+<div class="flex items-center gap-md mt-sm">
+<label class="flex-1 flex flex-col items-center justify-center p-md border-2 border-primary bg-primary/5 rounded-lg cursor-pointer transition-colors relative">
+<input checked="" class="sr-only" name="density" type="radio" value="compact"/>
+<span class="material-symbols-outlined text-[24px] text-primary mb-xs">format_line_spacing</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Compact</span>
+<div class="absolute top-2 right-2 h-2 w-2 bg-primary rounded-full"></div>
+</label>
+<label class="flex-1 flex flex-col items-center justify-center p-md border-2 border-outline-variant hover:border-outline bg-surface-container-lowest rounded-lg cursor-pointer transition-colors">
+<input class="sr-only" name="density" type="radio" value="cozy"/>
+<span class="material-symbols-outlined text-[24px] text-secondary mb-xs">table_rows</span>
+<span class="font-label-md text-label-md text-secondary">Cozy</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Action Bar (Sticky or bottom of content) -->
+<div class="mt-auto pt-lg border-t border-outline-variant flex justify-end gap-md items-center bg-background">
+<span class="font-body-sm text-body-sm text-secondary mr-auto flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">info</span>
+                        Unsaved changes will be lost if you leave this page.
+                    </span>
+<button class="bg-transparent text-secondary border border-outline border-opacity-20 hover:bg-surface-container-high font-label-md text-label-md px-lg py-sm rounded-DEFAULT transition-colors">
+                        Reset to Defaults
+                    </button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-sm rounded-DEFAULT hover:opacity-90 transition-opacity shadow-sm">
+                        Save Preferences
+                    </button>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full py-xs px-lg border-t border-outline-variant flex justify-between items-center shrink-0 mt-auto">
+<span class="font-label-md text-label-md text-secondary">© 2024 RecoverLoop Console</span>
+<div class="flex items-center gap-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline opacity-100" href="#">Last Synced: 2m ago</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:underline opacity-100 flex items-center gap-xs" href="#">
+<span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+                        Bridge Status: Healthy
+                    </a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>
