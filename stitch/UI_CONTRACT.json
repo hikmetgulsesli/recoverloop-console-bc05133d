@@ -1,0 +1,1303 @@
+[
+  {
+    "screenId": "1a8283aae35e4e80ad0e18860b09e474",
+    "screenTitle": "Pipeline Board - RecoverLoop Console",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 155
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 174
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 366
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 367
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 198
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 212
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 245
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 257
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 276
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 288
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 294
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 306
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 325
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 337
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 355
+      },
+      {
+        "type": "input",
+        "label": "Search Records...",
+        "inputType": "text",
+        "placeholder": "Search Records...",
+        "line": 180
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 155
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 174
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 366
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 367
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 184
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 195
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 198
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 212
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 245
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 257
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 276
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 288
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 294
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 306
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 325
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 337
+      },
+      {
+        "type": "button",
+        "label": "Action",
+        "line": 355
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search Records...",
+        "inputType": "text",
+        "placeholder": "Search Records...",
+        "line": 180
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 25,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "d2a33e6a760c46a3a6d0b81a6b693e9d",
+    "screenTitle": "Feedback Editor - RecoverLoop Console",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Go back",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "Cancel Edit",
+        "line": 144
+      },
+      {
+        "type": "button",
+        "label": "Record",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "format_bold",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "format_italic",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "code",
+        "line": 218
+      },
+      {
+        "type": "button",
+        "label": "format_list_bulleted",
+        "line": 220
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 168
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 177
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 190
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 201
+      },
+      {
+        "type": "input",
+        "label": "Add technical context, stack traces, or recovery instructions here...",
+        "inputType": "textarea",
+        "placeholder": "Add technical context, stack traces, or recovery instructions here...",
+        "line": 222
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 162
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Go back",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "Cancel Edit",
+        "line": 144
+      },
+      {
+        "type": "button",
+        "label": "Record",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "format_bold",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "format_italic",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "code",
+        "line": 218
+      },
+      {
+        "type": "button",
+        "label": "format_list_bulleted",
+        "line": 220
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 168
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 177
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 190
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 201
+      },
+      {
+        "type": "input",
+        "label": "Add technical context, stack traces, or recovery instructions here...",
+        "inputType": "textarea",
+        "placeholder": "Add technical context, stack traces, or recovery instructions here...",
+        "line": 222
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 13,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "84bed851170c44039c406c7091280f4e",
+    "screenTitle": "Feedback Operations - RecoverLoop Console",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 152
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 162
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 179
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 180
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 540
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 541
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 197
+      },
+      {
+        "type": "button",
+        "label": "Clear All",
+        "line": 267
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 312
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 326
+      },
+      {
+        "type": "button",
+        "label": "Export",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 372
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 399
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 426
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 453
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 472
+      },
+      {
+        "type": "button",
+        "label": "Halt Recovery",
+        "line": 526
+      },
+      {
+        "type": "button",
+        "label": "Manual Override",
+        "line": 529
+      },
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 187
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 275
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 279
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 283
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 287
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 295
+      },
+      {
+        "type": "input",
+        "label": "Filter by team...",
+        "inputType": "text",
+        "placeholder": "Filter by team...",
+        "line": 308
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 152
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 162
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 179
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 180
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 540
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 541
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 197
+      },
+      {
+        "type": "button",
+        "label": "Clear All",
+        "line": 267
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 312
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 326
+      },
+      {
+        "type": "button",
+        "label": "Export",
+        "line": 330
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 372
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 399
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 426
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 453
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 472
+      },
+      {
+        "type": "button",
+        "label": "Halt Recovery",
+        "line": 526
+      },
+      {
+        "type": "button",
+        "label": "Manual Override",
+        "line": 529
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 187
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 275
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 279
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 283
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 287
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 295
+      },
+      {
+        "type": "input",
+        "label": "Filter by team...",
+        "inputType": "text",
+        "placeholder": "Filter by team...",
+        "line": 308
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 31,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "74c306c68ecf4554a0f4e1dad49b2865",
+    "screenTitle": "Settings and Preferences - RecoverLoop Console",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 365
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 366
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 191
+      },
+      {
+        "type": "button",
+        "label": "Copy",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "Copy",
+        "line": 224
+      },
+      {
+        "type": "button",
+        "label": "Rotate",
+        "line": 228
+      },
+      {
+        "type": "button",
+        "label": "New Filter",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 262
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 269
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 270
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 277
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 278
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 353
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 356
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 213
+      },
+      {
+        "type": "input",
+        "label": "password",
+        "inputType": "password",
+        "line": 223
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 300
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 307
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 314
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 331
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 337
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Help",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "Documentation",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "line": 365
+      },
+      {
+        "type": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "line": 366
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 191
+      },
+      {
+        "type": "button",
+        "label": "Copy",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "Copy",
+        "line": 224
+      },
+      {
+        "type": "button",
+        "label": "Rotate",
+        "line": 228
+      },
+      {
+        "type": "button",
+        "label": "New Filter",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 261
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 262
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 269
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 270
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 277
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 278
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 353
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 356
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 213
+      },
+      {
+        "type": "input",
+        "label": "password",
+        "inputType": "password",
+        "line": 223
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 300
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 307
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 314
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 331
+      },
+      {
+        "type": "input",
+        "label": "radio",
+        "inputType": "radio",
+        "line": 337
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 32,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "39420306c2fb499e89e794920bde1f6c",
+    "screenTitle": "Empty and Error Recovery - RecoverLoop Console",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 170
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 174
+      },
+      {
+        "type": "link",
+        "label": "bridge status logs",
+        "href": "#",
+        "line": 239
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 227
+      },
+      {
+        "type": "button",
+        "label": "Create First Feedback",
+        "line": 231
+      },
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 184
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Live",
+        "href": "#",
+        "line": 170
+      },
+      {
+        "type": "link",
+        "label": "Recovering",
+        "href": "#",
+        "line": 174
+      },
+      {
+        "type": "link",
+        "label": "bridge status logs",
+        "href": "#",
+        "line": 239
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "Create Feedback",
+        "line": 194
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 227
+      },
+      {
+        "type": "button",
+        "label": "Create First Feedback",
+        "line": 231
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 184
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 10,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
