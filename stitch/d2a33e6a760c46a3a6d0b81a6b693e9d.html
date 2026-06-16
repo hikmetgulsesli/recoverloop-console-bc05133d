@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Feedback Editor - RecoverLoop Console</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#505f76",
+                      "inverse-on-surface": "#eff1f3",
+                      "surface-variant": "#e0e3e5",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#d8dadc",
+                      "primary": "#3525cd",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "on-secondary-container": "#54647a",
+                      "secondary-container": "#d0e1fb",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-container": "#eceef0",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-background": "#191c1e",
+                      "on-tertiary-container": "#ffd2be",
+                      "inverse-surface": "#2d3133",
+                      "surface-container-low": "#f2f4f6",
+                      "on-secondary-fixed": "#0b1c30",
+                      "tertiary": "#7e3000",
+                      "error-container": "#ffdad6",
+                      "background": "#f7f9fb",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#4d44e3",
+                      "surface": "#f7f9fb",
+                      "tertiary-fixed": "#ffdbcc",
+                      "outline": "#777587",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "primary-container": "#4f46e5",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#e2dfff",
+                      "on-surface": "#191c1e",
+                      "on-surface-variant": "#464555",
+                      "tertiary-container": "#a44100",
+                      "on-primary-fixed": "#0f0069",
+                      "outline-variant": "#c7c4d8",
+                      "surface-container-high": "#e6e8ea",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#d3e4fe",
+                      "on-primary-container": "#dad7ff",
+                      "on-tertiary-fixed": "#351000",
+                      "surface-bright": "#f7f9fb",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "sm": "8px",
+                      "container-margin": "24px",
+                      "md": "16px",
+                      "base": "4px",
+                      "xs": "4px",
+                      "lg": "24px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "code": ["JetBrains Mono"],
+                      "headline-md": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "body-lg": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "code": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for markdown area */
+        .markdown-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .markdown-scroll::-webkit-scrollbar-track {
+            background: #f7f9fb;
+        }
+        .markdown-scroll::-webkit-scrollbar-thumb {
+            background-color: #c7c4d8;
+            border-radius: 4px;
+        }
+        /* Unsaved changes banner animation */
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .banner-enter {
+            animation: slideDown 0.3s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar (Linear intent - Close/Back implies temporary departure, but keeping generic header for editor context) -->
+<header class="bg-surface-container-lowest h-16 w-full border-b border-outline-variant flex justify-between items-center px-lg sticky top-0 z-50">
+<div class="flex items-center gap-md">
+<button aria-label="Go back" class="text-on-surface-variant hover:text-primary transition-opacity flex items-center justify-center rounded-full w-8 h-8 hover:bg-surface-container-low">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">RecoverLoop Console</h1>
+<p class="font-label-md text-label-md text-on-surface-variant">Editing Feedback Record #FR-9021</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant inline-block"></span> Unsaved Changes
+            </span>
+<div class="flex gap-sm">
+<button class="px-md py-sm rounded border border-outline text-secondary font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                    Cancel Edit
+                </button>
+<button class="px-md py-sm rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-surface-tint transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">save</span>
+                    Save Record
+                </button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col md:flex-row w-full max-w-[1600px] mx-auto">
+<!-- Editor Left Pane -->
+<section class="flex-grow p-lg flex flex-col gap-lg border-r border-outline-variant bg-surface-container-lowest">
+<div class="pb-md border-b border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Feedback Editor</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Modify the feedback parameters and context before re-injecting into the pipeline.</p>
+</div>
+<form class="flex flex-col gap-lg max-w-3xl">
+<!-- Story Title -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-xs" for="story-title">
+                        Story Title <span class="text-error">*</span>
+</label>
+<input class="w-full px-md py-sm border border-outline-variant rounded bg-surface-container-lowest text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-shadow outline-none" id="story-title" required="" type="text" value="Database Connection Timeout during Spike"/>
+</div>
+<!-- PR Reference (with validation error simulation) -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-xs" for="pr-ref">
+                        PR Reference
+                    </label>
+<div class="relative">
+<span class="absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined text-[18px]">link</span>
+<input class="w-full pl-xl pr-md py-sm border border-error rounded bg-surface-container-lowest text-on-surface font-body-md focus:border-error focus:ring-1 focus:ring-error transition-shadow outline-none" id="pr-ref" type="text" value="github.com/recoverloop/core/pull/invalid-format"/>
+</div>
+<p class="font-body-sm text-body-sm text-error flex items-center gap-xs mt-xs">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                        Invalid PR URL format. Expected: https://github.com/org/repo/pull/123
+                    </p>
+</div>
+<!-- Retry Logic Policy & Environment -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-xs" for="retry-policy">
+                            Retry Logic Policy <span class="text-error">*</span>
+</label>
+<select class="w-full px-md py-sm border border-outline-variant rounded bg-surface-container-lowest text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none cursor-pointer" id="retry-policy">
+<option value="exponential">Exponential Backoff (Default)</option>
+<option selected="" value="linear">Linear Retry (5m intervals)</option>
+<option value="immediate">Immediate (No delay)</option>
+<option value="manual">Manual Intervention</option>
+</select>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-xs" for="environment">
+                            Target Environment
+                        </label>
+<select class="w-full px-md py-sm border border-outline-variant rounded bg-surface-container-lowest text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none cursor-pointer" disabled="" id="environment">
+<option selected="" value="production">Production (US-East)</option>
+</select>
+</div>
+</div>
+<!-- Notes (Markdown) -->
+<div class="flex flex-col gap-xs flex-grow h-full min-h-[300px]">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-xs" for="notes">
+                            Technical Notes
+                        </label>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">Markdown Supported</span>
+</div>
+<div class="border border-outline-variant rounded bg-surface-container-lowest flex flex-col h-full">
+<div class="flex items-center gap-sm px-md py-xs border-b border-outline-variant bg-surface-container-low">
+<button class="text-on-surface-variant hover:text-primary p-1 rounded hover:bg-surface-container-highest transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">format_bold</span></button>
+<button class="text-on-surface-variant hover:text-primary p-1 rounded hover:bg-surface-container-highest transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">format_italic</span></button>
+<button class="text-on-surface-variant hover:text-primary p-1 rounded hover:bg-surface-container-highest transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">code</span></button>
+<div class="w-[1px] h-4 bg-outline-variant mx-xs"></div>
+<button class="text-on-surface-variant hover:text-primary p-1 rounded hover:bg-surface-container-highest transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">format_list_bulleted</span></button>
+</div>
+<textarea class="w-full p-md font-code text-code text-on-surface bg-transparent resize-none outline-none h-full markdown-scroll focus:ring-0 border-none" id="notes" placeholder="Add technical context, stack traces, or recovery instructions here...">The connection pool exhausted during the 14:00 UTC spike. 
+
+We need to adjust the retry logic to linear to prevent overwhelming the DB on recovery. 
+Previous exponential backoff resulted in a thundering herd problem.</textarea></div></div></form></section></main></body></html>

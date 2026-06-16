@@ -1,0 +1,57 @@
+[
+  {
+    "screenId": "1a8283aae35e4e80ad0e18860b09e474",
+    "title": "Pipeline Board - RecoverLoop Console",
+    "htmlFile": "1a8283aae35e4e80ad0e18860b09e474.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAzN2M2NTk3YTQzYTQ0OWI5YWViYTFkNDk3ZDVhOTQ1EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM2NjEwMjIyMDM5MTY2MDg3OTQw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverloop-console-bc05133d/stitch/1a8283aae35e4e80ad0e18860b09e474.html",
+    "surfaceIds": [
+      "SURF_PIPELINE_BOARD"
+    ]
+  },
+  {
+    "screenId": "d2a33e6a760c46a3a6d0b81a6b693e9d",
+    "title": "Feedback Editor - RecoverLoop Console",
+    "htmlFile": "d2a33e6a760c46a3a6d0b81a6b693e9d.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2I2ZDMzMWFlZWM2YTQxMzRiNGY4NGM4OTQxZWZmNjRkEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM2NjEwMjIyMDM5MTY2MDg3OTQw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverloop-console-bc05133d/stitch/d2a33e6a760c46a3a6d0b81a6b693e9d.html",
+    "surfaceIds": [
+      "SURF_FEEDBACK_EDITOR"
+    ]
+  },
+  {
+    "screenId": "84bed851170c44039c406c7091280f4e",
+    "title": "Feedback Operations - RecoverLoop Console",
+    "htmlFile": "84bed851170c44039c406c7091280f4e.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzY0NzEyNzllYjc0ZDRmYzM5MjYzODE2ODQ3YWI3MDllEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM2NjEwMjIyMDM5MTY2MDg3OTQw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverloop-console-bc05133d/stitch/84bed851170c44039c406c7091280f4e.html",
+    "surfaceIds": [
+      "SURF_FEEDBACK_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "74c306c68ecf4554a0f4e1dad49b2865",
+    "title": "Settings and Preferences - RecoverLoop Console",
+    "htmlFile": "74c306c68ecf4554a0f4e1dad49b2865.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzgxZjQ0MDlhNjczNzRjZTM5ZDBlNjdlY2U4NzhiMzMxEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM2NjEwMjIyMDM5MTY2MDg3OTQw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverloop-console-bc05133d/stitch/74c306c68ecf4554a0f4e1dad49b2865.html",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  },
+  {
+    "screenId": "39420306c2fb499e89e794920bde1f6c",
+    "title": "Empty and Error Recovery - RecoverLoop Console",
+    "htmlFile": "39420306c2fb499e89e794920bde1f6c.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM0OTdmOTIwODY5ZTRkNGU4MGM3YTRmYzI5YmQxNmQ3EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM2NjEwMjIyMDM5MTY2MDg3OTQw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverloop-console-bc05133d/stitch/39420306c2fb499e89e794920bde1f6c.html",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  }
+]

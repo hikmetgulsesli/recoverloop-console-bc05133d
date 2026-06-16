@@ -1,0 +1,47 @@
+[
+  {
+    "screenId": "1a8283aae35e4e80ad0e18860b09e474",
+    "name": "Pipeline Board - RecoverLoop Console",
+    "type": "app-screen",
+    "description": "Pipeline Board - RecoverLoop Console screen",
+    "surfaceIds": [
+      "SURF_PIPELINE_BOARD"
+    ]
+  },
+  {
+    "screenId": "d2a33e6a760c46a3a6d0b81a6b693e9d",
+    "name": "Feedback Editor - RecoverLoop Console",
+    "type": "form",
+    "description": "Feedback Editor - RecoverLoop Console screen",
+    "surfaceIds": [
+      "SURF_FEEDBACK_EDITOR"
+    ]
+  },
+  {
+    "screenId": "84bed851170c44039c406c7091280f4e",
+    "name": "Feedback Operations - RecoverLoop Console",
+    "type": "app-screen",
+    "description": "Feedback Operations - RecoverLoop Console screen",
+    "surfaceIds": [
+      "SURF_FEEDBACK_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "74c306c68ecf4554a0f4e1dad49b2865",
+    "name": "Settings and Preferences - RecoverLoop Console",
+    "type": "settings",
+    "description": "Settings and Preferences - RecoverLoop Console screen",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  },
+  {
+    "screenId": "39420306c2fb499e89e794920bde1f6c",
+    "name": "Empty and Error Recovery - RecoverLoop Console",
+    "type": "error",
+    "description": "Empty and Error Recovery - RecoverLoop Console screen",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  }
+]

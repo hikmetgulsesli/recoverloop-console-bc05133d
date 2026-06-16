@@ -1,0 +1,621 @@
+[
+  {
+    "screenId": "1a8283aae35e4e80ad0e18860b09e474",
+    "title": "Pipeline Board - RecoverLoop Console",
+    "componentName": "PipelineBoardRecoverloopConsole",
+    "file": "src/screens/PipelineBoardRecoverloopConsole.tsx",
+    "buttons": 15,
+    "inputs": 1,
+    "links": 9,
+    "actions": [
+      {
+        "id": "create-feedback-1",
+        "kind": "button",
+        "label": "Create Feedback",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "filter-4",
+        "kind": "button",
+        "label": "Filter",
+        "index": 3
+      },
+      {
+        "id": "sort-5",
+        "kind": "button",
+        "label": "Sort",
+        "index": 4
+      },
+      {
+        "id": "more-horiz-6",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 5
+      },
+      {
+        "id": "add-action-7",
+        "kind": "button",
+        "label": "Add Action",
+        "index": 6
+      },
+      {
+        "id": "more-horiz-8",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 7
+      },
+      {
+        "id": "add-action-9",
+        "kind": "button",
+        "label": "Add Action",
+        "index": 8
+      },
+      {
+        "id": "more-horiz-10",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 9
+      },
+      {
+        "id": "add-action-11",
+        "kind": "button",
+        "label": "Add Action",
+        "index": 10
+      },
+      {
+        "id": "more-horiz-12",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 11
+      },
+      {
+        "id": "add-action-13",
+        "kind": "button",
+        "label": "Add Action",
+        "index": 12
+      },
+      {
+        "id": "more-horiz-14",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 13
+      },
+      {
+        "id": "add-action-15",
+        "kind": "button",
+        "label": "Add Action",
+        "index": 14
+      },
+      {
+        "id": "feedback-operations-1",
+        "kind": "link",
+        "label": "Feedback Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-board-2",
+        "kind": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "help-4",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "documentation-5",
+        "kind": "link",
+        "label": "Documentation",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "live-6",
+        "kind": "link",
+        "label": "Live",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "recovering-7",
+        "kind": "link",
+        "label": "Recovering",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "last-synced-2m-ago-8",
+        "kind": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "index": 7
+      },
+      {
+        "id": "bridge-status-healthy-9",
+        "kind": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "index": 8
+      }
+    ]
+  },
+  {
+    "screenId": "d2a33e6a760c46a3a6d0b81a6b693e9d",
+    "title": "Feedback Editor - RecoverLoop Console",
+    "componentName": "FeedbackEditorRecoverloopConsole",
+    "file": "src/screens/FeedbackEditorRecoverloopConsole.tsx",
+    "buttons": 7,
+    "inputs": 2,
+    "links": 0,
+    "actions": [
+      {
+        "id": "go-back-1",
+        "kind": "button",
+        "label": "Go back",
+        "index": 0
+      },
+      {
+        "id": "cancel-edit-2",
+        "kind": "button",
+        "label": "Cancel Edit",
+        "index": 1
+      },
+      {
+        "id": "save-record-3",
+        "kind": "button",
+        "label": "Save Record",
+        "index": 2
+      },
+      {
+        "id": "format-bold-4",
+        "kind": "button",
+        "label": "Format Bold",
+        "index": 3
+      },
+      {
+        "id": "format-italic-5",
+        "kind": "button",
+        "label": "Format Italic",
+        "index": 4
+      },
+      {
+        "id": "code-6",
+        "kind": "button",
+        "label": "Code",
+        "index": 5
+      },
+      {
+        "id": "format-list-bulleted-7",
+        "kind": "button",
+        "label": "Format List Bulleted",
+        "index": 6
+      }
+    ]
+  },
+  {
+    "screenId": "84bed851170c44039c406c7091280f4e",
+    "title": "Feedback Operations - RecoverLoop Console",
+    "componentName": "FeedbackOperationsRecoverloopConsole",
+    "file": "src/screens/FeedbackOperationsRecoverloopConsole.tsx",
+    "buttons": 15,
+    "inputs": 6,
+    "links": 9,
+    "actions": [
+      {
+        "id": "menu-1",
+        "kind": "button",
+        "label": "Menu",
+        "index": 0
+      },
+      {
+        "id": "create-feedback-2",
+        "kind": "button",
+        "label": "Create Feedback",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 2
+      },
+      {
+        "id": "account-circle-4",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 3
+      },
+      {
+        "id": "clear-all-5",
+        "kind": "button",
+        "label": "Clear All",
+        "index": 4
+      },
+      {
+        "id": "close-6",
+        "kind": "button",
+        "label": "Close",
+        "index": 5
+      },
+      {
+        "id": "filter-7",
+        "kind": "button",
+        "label": "Filter",
+        "index": 6
+      },
+      {
+        "id": "export-8",
+        "kind": "button",
+        "label": "Export",
+        "index": 7
+      },
+      {
+        "id": "edit-9",
+        "kind": "button",
+        "label": "Edit",
+        "index": 8
+      },
+      {
+        "id": "edit-10",
+        "kind": "button",
+        "label": "Edit",
+        "index": 9
+      },
+      {
+        "id": "retry-load-11",
+        "kind": "button",
+        "label": "Retry Load",
+        "index": 10
+      },
+      {
+        "id": "edit-12",
+        "kind": "button",
+        "label": "Edit",
+        "index": 11
+      },
+      {
+        "id": "close-13",
+        "kind": "button",
+        "label": "Close",
+        "index": 12
+      },
+      {
+        "id": "halt-recovery-14",
+        "kind": "button",
+        "label": "Halt Recovery",
+        "index": 13
+      },
+      {
+        "id": "manual-override-15",
+        "kind": "button",
+        "label": "Manual Override",
+        "index": 14
+      },
+      {
+        "id": "feedback-operations-1",
+        "kind": "link",
+        "label": "Feedback Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-board-2",
+        "kind": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "help-4",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "documentation-5",
+        "kind": "link",
+        "label": "Documentation",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "live-6",
+        "kind": "link",
+        "label": "Live",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "recovering-7",
+        "kind": "link",
+        "label": "Recovering",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "last-synced-2m-ago-8",
+        "kind": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "index": 7
+      },
+      {
+        "id": "bridge-status-healthy-9",
+        "kind": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "index": 8
+      }
+    ]
+  },
+  {
+    "screenId": "74c306c68ecf4554a0f4e1dad49b2865",
+    "title": "Settings and Preferences - RecoverLoop Console",
+    "componentName": "SettingsAndPreferencesRecoverloopConsole",
+    "file": "src/screens/SettingsAndPreferencesRecoverloopConsole.tsx",
+    "buttons": 16,
+    "inputs": 7,
+    "links": 9,
+    "actions": [
+      {
+        "id": "create-feedback-1",
+        "kind": "button",
+        "label": "Create Feedback",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "close-4",
+        "kind": "button",
+        "label": "Close",
+        "index": 3
+      },
+      {
+        "id": "copy-5",
+        "kind": "button",
+        "label": "Copy",
+        "index": 4
+      },
+      {
+        "id": "copy-6",
+        "kind": "button",
+        "label": "Copy",
+        "index": 5
+      },
+      {
+        "id": "rotate-7",
+        "kind": "button",
+        "label": "Rotate",
+        "index": 6
+      },
+      {
+        "id": "new-filter-8",
+        "kind": "button",
+        "label": "New Filter",
+        "index": 7
+      },
+      {
+        "id": "edit-9",
+        "kind": "button",
+        "label": "Edit",
+        "index": 8
+      },
+      {
+        "id": "delete-10",
+        "kind": "button",
+        "label": "Delete",
+        "index": 9
+      },
+      {
+        "id": "edit-11",
+        "kind": "button",
+        "label": "Edit",
+        "index": 10
+      },
+      {
+        "id": "delete-12",
+        "kind": "button",
+        "label": "Delete",
+        "index": 11
+      },
+      {
+        "id": "edit-13",
+        "kind": "button",
+        "label": "Edit",
+        "index": 12
+      },
+      {
+        "id": "delete-14",
+        "kind": "button",
+        "label": "Delete",
+        "index": 13
+      },
+      {
+        "id": "reset-to-defaults-15",
+        "kind": "button",
+        "label": "Reset to Defaults",
+        "index": 14
+      },
+      {
+        "id": "save-preferences-16",
+        "kind": "button",
+        "label": "Save Preferences",
+        "index": 15
+      },
+      {
+        "id": "feedback-operations-1",
+        "kind": "link",
+        "label": "Feedback Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-board-2",
+        "kind": "link",
+        "label": "Pipeline Board",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "help-4",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "documentation-5",
+        "kind": "link",
+        "label": "Documentation",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "live-6",
+        "kind": "link",
+        "label": "Live",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "recovering-7",
+        "kind": "link",
+        "label": "Recovering",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "last-synced-2m-ago-8",
+        "kind": "link",
+        "label": "Last Synced: 2m ago",
+        "href": "#",
+        "index": 7
+      },
+      {
+        "id": "bridge-status-healthy-9",
+        "kind": "link",
+        "label": "Bridge Status: Healthy",
+        "href": "#",
+        "index": 8
+      }
+    ]
+  },
+  {
+    "screenId": "39420306c2fb499e89e794920bde1f6c",
+    "title": "Empty and Error Recovery - RecoverLoop Console",
+    "componentName": "EmptyAndErrorRecoveryRecoverloopConsole",
+    "file": "src/screens/EmptyAndErrorRecoveryRecoverloopConsole.tsx",
+    "buttons": 6,
+    "inputs": 1,
+    "links": 3,
+    "actions": [
+      {
+        "id": "menu-1",
+        "kind": "button",
+        "label": "Menu",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "create-feedback-4",
+        "kind": "button",
+        "label": "Create Feedback",
+        "index": 3
+      },
+      {
+        "id": "retry-load-5",
+        "kind": "button",
+        "label": "Retry Load",
+        "index": 4
+      },
+      {
+        "id": "create-first-feedback-6",
+        "kind": "button",
+        "label": "Create First Feedback",
+        "index": 5
+      },
+      {
+        "id": "live-1",
+        "kind": "link",
+        "label": "Live",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "recovering-2",
+        "kind": "link",
+        "label": "Recovering",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "bridge-status-logs-3",
+        "kind": "link",
+        "label": "bridge status logs",
+        "href": "#",
+        "index": 2
+      }
+    ]
+  }
+]
